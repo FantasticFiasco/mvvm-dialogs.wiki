@@ -1,0 +1,1 @@
+More interesting than the implementation of the framework is the usage of it, so lets start with that. This chapter will demonstrate the code required to show the supported dialogs.
