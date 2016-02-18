@@ -1,12 +1,12 @@
-**Intro**
+__Intro__
 * [[Why MVVM Dialogs?]]
 
-**Dialog types**
+__Dialog types__
 * [[Modal and non-modal dialogs]]
 * [[Message box]]
 * [[Open file dialog]]
 * [[Save file dialog]]
 * [[Folder browser dialog]]
 
-**Advanced usage**
+__Advanced usage__
 * [[Logging]]
