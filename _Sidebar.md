@@ -1,4 +1,4 @@
-__Intro__
+__Introduction__
 * [[Why MVVM Dialogs?]]
 
 __Dialog types__
