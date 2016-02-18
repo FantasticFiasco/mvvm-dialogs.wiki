@@ -1,7 +1,7 @@
 __Introduction__
 * [[Why MVVM Dialogs?]]
 
-__Dialog types__
+__Supported dialog types__
 * [[Modal and non-modal dialogs]]
 * [[Message box]]
 * [[Open file dialog]]
