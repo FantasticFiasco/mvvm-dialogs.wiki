@@ -1,4 +1,4 @@
-Normally there is no need to expose the internal log messages, but if the need emerges it is now possible using configuration of the class `Logger` in namespace `MvvmDialogs.Logging`.
+Normally there is no need to expose the internal log messages, but if the need emerges it is possible using configuration of the class `Logger` in namespace `MvvmDialogs.Logging`.
 
 This sample shows how messages are logged using `Trace.WriteLine`.
 
