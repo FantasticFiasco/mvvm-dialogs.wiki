@@ -15,6 +15,6 @@ __WPF demo applications__
 __UWP demo applications__
 * [Content dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/Universal/Demo/Demo.ContentDialog)
 * [Message dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/Universal/Demo/Demo.MessageDialog)
-* [Single and mutiple file picker](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/Universal/Demo/Demo.PickFiles)
+* [Single and mutiple file pickers](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/Universal/Demo/Demo.PickFiles)
 * [Save file picker](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/Universal/Demo/Demo.PickSaveFile)
 * [Single folder picker](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/Universal/Demo/Demo.PickSingleFolder)
