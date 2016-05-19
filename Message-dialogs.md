@@ -1,7 +1,7 @@
 In the view model, open the dialog by calling `IDialogService.ShowMessageDialogAsync`.
 
 ```c#
-public class MainPageViewModel : ViewModelBase
+public class MainPageViewModel : INotifyPropertyChanged
 {
   private readonly IDialogService dialogService;
 
