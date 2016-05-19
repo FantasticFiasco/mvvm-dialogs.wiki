@@ -1,4 +1,4 @@
-### Pick Single File
+### Pick single file
 
 In the view model, open the dialog by calling `IDialogService.PickSingleFileAsync`.
 
@@ -29,7 +29,7 @@ public class MainPageViewModel : ViewModelBase
 }
 ```
 
-### Pick Multiple Files
+### Pick multiple files
 
 In the view model, open the dialog by calling `IDialogService.PickMultipleFilesAsync`.
 
