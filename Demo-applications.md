@@ -5,16 +5,16 @@ The demo applications are implemented using [MVVM Light Toolkit](http://www.mvvm
 All demo applications are accessible using the solution found in [src](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src), but you can also open the individual projects found in the following paths.
 
 __WPF demo applications__
-* [Modal dialog demo](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.ModalDialog)
-* [Non-modal dialog demo](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.NonModalDialog)
-* [Message box demo](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.MessageBox)
-* [Open file dialog demo](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.OpenFileDialog)
-* [Save file dialog demo](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.SaveFileDialog)
-* [Folder browser dialog demo](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.FolderBrowserDialog)
+* [Modal dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.ModalDialog)
+* [Non-modal dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.NonModalDialog)
+* [Message box](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.MessageBox)
+* [Open file dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.OpenFileDialog)
+* [Save file dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.SaveFileDialog)
+* [Folder browser dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.FolderBrowserDialog)
 
 __UWP demo applications__
-* [Content dialog demo](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/Universal/Demo/Demo.ContentDialog)
-* [Message dialog demo](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/Universal/Demo/Demo.MessageDialog)
-* [Single and mutiple file picker demo](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/Universal/Demo/Demo.PickFiles)
-* [Save file picker demo](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/Universal/Demo/Demo.PickSaveFile)
-* [Single folder picker demo](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/Universal/Demo/Demo.PickSingleFolder)
+* [Content dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/Universal/Demo/Demo.ContentDialog)
+* [Message dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/Universal/Demo/Demo.MessageDialog)
+* [Single and mutiple file picker](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/Universal/Demo/Demo.PickFiles)
+* [Save file picker](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/Universal/Demo/Demo.PickSaveFile)
+* [Single folder picker](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/Universal/Demo/Demo.PickSingleFolder)
