@@ -1,7 +1,7 @@
 __Introduction__
 * [[Why MVVM Dialogs?]]
 
-__Supported dialog types__
+__WPF dialog types__
 * [[Modal and non‐modal dialogs]]
 * [[Message box]]
 * [[Open file dialog]]
