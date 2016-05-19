@@ -8,5 +8,12 @@ __WPF dialog types__
 * [[Save file dialog]]
 * [[Folder browser dialog]]
 
+__UWP dialog types__
+* [[Content dialogs]]
+* [[Message dialogs]]
+* [[Single/Multiple file pickers]]
+* [[Save file pickers]]
+* [[Single folder pickers]]
+
 __Advanced usage__
 * [[Logging]]
