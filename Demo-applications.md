@@ -4,7 +4,8 @@ The demo applications are implemented using [MVVM Light Toolkit](http://www.mvvm
 
 All demo applications are accessible using the solution found in [src](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src), but you can also open the individual projects found in the following paths.
 
-__WPF demo applications__
+### WPF demo applications
+
 * [Modal dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.ModalDialog)
 * [Non-modal dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.NonModalDialog)
 * [Message box](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.MessageBox)
@@ -12,7 +13,8 @@ __WPF demo applications__
 * [Save file dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.SaveFileDialog)
 * [Folder browser dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.FolderBrowserDialog)
 
-__UWP demo applications__
+### UWP demo applications
+
 * [Content dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/Universal/Demo/Demo.ContentDialog)
 * [Message dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/Universal/Demo/Demo.MessageDialog)
 * [Single and mutiple file pickers](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/Universal/Demo/Demo.PickFiles)
