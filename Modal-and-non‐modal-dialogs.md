@@ -13,11 +13,11 @@ To show a modal dialog using explicit dialog type syntax start by registering th
 
 ```xaml
 <UserControl
-  x:Class="DemoApplication.Features.Dialog.Modal.Views.ModalDialogTabContent"
-  xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-  xmlns:md="https://github.com/fantasticfiasco/mvvm-dialogs"
-  md:DialogServiceViews.IsRegistered="True">
+    x:Class="DemoApplication.Features.Dialog.Modal.Views.ModalDialogTabContent"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:md="https://github.com/fantasticfiasco/mvvm-dialogs"
+    md:DialogServiceViews.IsRegistered="True">
   
 </UserControl>
 ```
@@ -27,23 +27,23 @@ In the view model, open the dialog by calling `IDialogService.ShowDialog<T>`.
 ```c#
 public class ModalDialogTabContentViewModel : INotifyPropertyChanged
 {
-  private readonly IDialogService dialogService;
+    private readonly IDialogService dialogService;
   
-  public ModalDialogTabContentViewModel(IDialogService dialogService)
-  {
-    this.dialogService = dialogService;
-  }
-  
-  private void ShowDialog()
-  {
-    var dialogViewModel = new AddTextDialogViewModel();
-
-    bool? success = dialogService.ShowDialog<AddTextDialog>(this, dialogViewModel));
-    if (success == true)
+    public ModalDialogTabContentViewModel(IDialogService dialogService)
     {
-      Texts.Add(dialogViewModel.Text);
+        this.dialogService = dialogService;
     }
-  }
+  
+    private void ShowDialog()
+    {
+        var dialogViewModel = new AddTextDialogViewModel();
+
+        bool? success = dialogService.ShowDialog<AddTextDialog>(this, dialogViewModel));
+        if (success == true)
+        {
+            Texts.Add(dialogViewModel.Text);
+        }
+    }
 }
 ```
 ### Showing a Modal Dialog Using Implicit Dialog Type Syntax
@@ -51,11 +51,11 @@ To show a modal dialog using implicit dialog type syntax start by registering th
 
 ```xaml
 <UserControl
-  x:Class="DemoApplication.Features.Dialog.Modal.Views.ModalDialogTabContent"
-  xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-  xmlns:md="https://github.com/fantasticfiasco/mvvm-dialogs"
-  md:DialogServiceViews.IsRegistered="True">
+    x:Class="DemoApplication.Features.Dialog.Modal.Views.ModalDialogTabContent"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:md="https://github.com/fantasticfiasco/mvvm-dialogs"
+    md:DialogServiceViews.IsRegistered="True">
   
 </UserControl>
 ```
@@ -65,23 +65,23 @@ Make sure the dialog type locator can locate the dialog type, and then let the v
 ```c#
 public class ModalDialogTabContentViewModel : INotifyPropertyChanged
 {
-  private readonly IDialogService dialogService;
+    private readonly IDialogService dialogService;
   
-  public ModalDialogTabContentViewModel(IDialogService dialogService)
-  {
-    this.dialogService = dialogService;
-  }
-  
-  private void ShowDialog()
-  {
-    var dialogViewModel = new AddTextDialogViewModel();
-
-    bool? success = dialogService.ShowDialog(this, dialogViewModel));
-    if (success == true)
+    public ModalDialogTabContentViewModel(IDialogService dialogService)
     {
-      Texts.Add(dialogViewModel.Text);
+        this.dialogService = dialogService;
     }
-  }
+  
+    private void ShowDialog()
+    {
+        var dialogViewModel = new AddTextDialogViewModel();
+
+        bool? success = dialogService.ShowDialog(this, dialogViewModel));
+        if (success == true)
+        {
+            Texts.Add(dialogViewModel.Text);
+        }
+    }
 }
 ```
 
@@ -90,11 +90,11 @@ To show a non-modal dialog using explicit dialog type syntax start by registerin
 
 ```xaml
 <UserControl
-  x:Class="DemoApplication.Features.Dialog.NonModal.Views.NonModalDialogTabContent"
-  xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-  xmlns:md="https://github.com/fantasticfiasco/mvvm-dialogs"
-  md:DialogServiceViews.IsRegistered="True">
+    x:Class="DemoApplication.Features.Dialog.NonModal.Views.NonModalDialogTabContent"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:md="https://github.com/fantasticfiasco/mvvm-dialogs"
+    md:DialogServiceViews.IsRegistered="True">
   
 </UserControl>
 ```
@@ -104,18 +104,18 @@ In the view model, open the dialog by calling `IDialogService.Show<T>`.
 ```c#
 public class NonModalDialogTabContentViewModel : INotifyPropertyChanged
 {
-  private readonly IDialogService dialogService;
+    private readonly IDialogService dialogService;
   
-  public NonModalDialogTabContentViewModel(IDialogService dialogService)
-  {
-    this.dialogService = dialogService;
-  }
+    public NonModalDialogTabContentViewModel(IDialogService dialogService)
+    {
+        this.dialogService = dialogService;
+    }
   
-  private void Show()
-  {
-    var dialogViewModel = new CurrentTimeDialogViewModel();
-    dialogService.Show<CurrentTimeDialog>(this, dialogViewModel));
-  }
+    private void Show()
+    {
+        var dialogViewModel = new CurrentTimeDialogViewModel();
+        dialogService.Show<CurrentTimeDialog>(this, dialogViewModel));
+    }
 }
 ```
 
@@ -124,11 +124,11 @@ To show a non-modal dialog using implicit dialog type syntax start by registerin
 
 ```xaml
 <UserControl
-  x:Class="DemoApplication.Features.Dialog.NonModal.Views.NonModalDialogTabContent"
-  xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-  xmlns:md="https://github.com/fantasticfiasco/mvvm-dialogs"
-  md:DialogServiceViews.IsRegistered="True">
+    x:Class="DemoApplication.Features.Dialog.NonModal.Views.NonModalDialogTabContent"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:md="https://github.com/fantasticfiasco/mvvm-dialogs"
+    md:DialogServiceViews.IsRegistered="True">
   
 </UserControl>
 ```
@@ -138,17 +138,17 @@ Make sure the dialog type locator can locate the dialog type, and then let the v
 ```c#
 public class NonModalDialogTabContentViewModel : INotifyPropertyChanged
 {
-  private readonly IDialogService dialogService;
+    private readonly IDialogService dialogService;
   
-  public NonModalDialogTabContentViewModel(IDialogService dialogService)
-  {
-    this.dialogService = dialogService;
-  }
+    public NonModalDialogTabContentViewModel(IDialogService dialogService)
+    {
+        this.dialogService = dialogService;
+    }
   
-  private void Show()
-  {
-    var dialogViewModel = new CurrentTimeDialogViewModel();
-    dialogService.Show(this, dialogViewModel));
-  }
+    private void Show()
+    {
+        var dialogViewModel = new CurrentTimeDialogViewModel();
+        dialogService.Show(this, dialogViewModel));
+    }
 }
 ```
