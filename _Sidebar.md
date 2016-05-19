@@ -11,7 +11,7 @@ __WPF dialog types__
 __UWP dialog types__
 * [[Content dialogs]]
 * [[Message dialogs]]
-* [[Single/Multiple file pickers]]
+* [[Single and multiple file pickers]]
 * [[Save file pickers]]
 * [[Single folder pickers]]
 
