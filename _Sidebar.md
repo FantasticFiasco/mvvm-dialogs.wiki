@@ -1,5 +1,6 @@
 __Introduction__
 * [[Why MVVM Dialogs?]]
+* [[Demo applications]]
 
 __WPF dialog types__
 * [[Modal and non‐modal dialogs]]
