@@ -1,6 +1,6 @@
 For each supported dialog type there is a demo application showing you its usage with `IDialogService`.
 
-The demo applications are implemented using [MVVM Light](http://www.mvvmlight.net/). The popularity of the framework and the fact that it now is a part of [.NET Foundation](https://www.dotnetfoundation.org/) makes it a good candidate for any project.
+The demo applications are implemented using [MVVM Light Toolkit](http://www.mvvmlight.net/). The popularity of the framework and the fact that it now is a part of [.NET Foundation](https://www.dotnetfoundation.org/) makes it a good candidate for any project.
 
 All demo applications are accessible using the solution found in [src](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src), but you can also open the individual projects found in the following paths.
 
