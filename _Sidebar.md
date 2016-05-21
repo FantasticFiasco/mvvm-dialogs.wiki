@@ -10,11 +10,11 @@ __WPF dialog types__
 * [[Folder browser dialog]]
 
 __UWP dialog types__
-* [[Content dialogs]]
-* [[Message dialogs]]
+* [[Content dialog]]
+* [[Message dialog]]
 * [[Single and multiple file pickers]]
-* [[Save file pickers]]
-* [[Single folder pickers]]
+* [[Save file picker]]
+* [[Single folder picker]]
 
 __Advanced usage__
 * [[Logging]]
