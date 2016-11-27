@@ -1,4 +1,4 @@
-Dialogs in WPF that don't inherit from `Window` are called _custom dialogs_. These custom dialogs are supported, but in order for `DialogService` to know how to interact with them, you will have to implement the `IWindow` interface.
+Dialogs in WPF that don't inherit from `Window` are called _custom dialogs_. These custom dialogs are supported, but in order for `DialogService` to know how to interact with them, you will have to implement a specific interface.
 
 ### The `IWindow` interface
 
