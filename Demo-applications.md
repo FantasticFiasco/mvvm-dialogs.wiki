@@ -7,8 +7,8 @@ All demo applications are accessible using the solution found in [src](https://g
 ### WPF demo applications
 
 * [Modal dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.ModalDialog)
-* [Custom modal dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.ModalCustomDialog)
 * [Non-modal dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.NonModalDialog)
+* [Custom modal dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.ModalCustomDialog)
 * [Custom non-modal dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.NonModalCustomDialog)
 * [Message box](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.MessageBox)
 * [Open file dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.OpenFileDialog)
