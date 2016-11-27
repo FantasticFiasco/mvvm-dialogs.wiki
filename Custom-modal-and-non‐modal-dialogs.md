@@ -2,7 +2,7 @@ Dialogs in WPF that don't inherit from `Window` are called _custom dialogs_. The
 
 ### The `IWindow` interface
 
-The properties and methods of the interface is a subset of the API of `Window`, and those familiar with WPF should be familiar with their purpose.
+The properties and methods of the interface is a subset of the `Window` API, and those familiar with WPF should be familiar with their purpose.
 
 ```csharp
 /// <summary>
