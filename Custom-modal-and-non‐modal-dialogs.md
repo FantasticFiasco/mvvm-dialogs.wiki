@@ -9,8 +9,8 @@ The properties and methods of the interface is a subset of the `Window` API, and
 /// Interface describing a window.
 /// </summary>
 /// <remarks>
-/// This interface is intended for use when custom windows, i.e. windows not inheriting from
-/// <see cref="Window"/>, should be shown.
+/// This interface is intended for use when custom windows, i.e. windows not
+/// inheriting from <see cref="Window"/>, should be shown.
 /// </remarks>
 public interface IWindow
 {
