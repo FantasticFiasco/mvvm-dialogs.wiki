@@ -29,7 +29,8 @@ public interface IWindow
     bool? DialogResult { get; set; }
 
     /// <summary>
-    /// Gets or sets the <see cref="ContentControl"/> that owns this <see cref="IWindow"/>.
+    /// Gets or sets the <see cref="ContentControl"/> that owns this
+    /// <see cref="IWindow"/>.
     /// </summary>
     ContentControl Owner { get; set; }
 
