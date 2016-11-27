@@ -57,7 +57,7 @@ The difference between showing a modal dialog inheriting from `Window` or a moda
 
 ### Showing a modal custom dialog using implicit dialog type syntax
 
-The code required for showing a modal custom dialog is exactly the same indifferent of whether the dialog is inheriting from `Window` or `IWindow`.
+The code required for showing a modal dialog is exactly the same indifferent of whether the dialog is inheriting from `Window` or `IWindow`.
 
 ### Showing a non-modal custom dialog using explicit dialog type syntax
 
@@ -65,4 +65,4 @@ The difference between showing a non-modal dialog inheriting from `Window` or a 
 
 ### Showing a non-modal custom dialog using implicit dialog type syntax
 
-The code required for showing a non-modal custom dialog is exactly the same indifferent of whether the dialog is inheriting from `Window` or `IWindow`.
+The code required for showing a non-modal dialog is exactly the same indifferent of whether the dialog is inheriting from `Window` or `IWindow`.
