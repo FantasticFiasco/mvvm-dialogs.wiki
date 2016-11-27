@@ -4,8 +4,8 @@ It is not a complete all-inclusive MVVM framework. It is designed to simplify th
 
 __Supported WPF dialogs__
 * Modal dialogs
-* Custom modal dialogs
 * Non-modal dialogs
+* Custom modal dialogs
 * Custom non-modal dialogs
 * Message boxes
 * Open file dialogs
