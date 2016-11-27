@@ -7,7 +7,9 @@ All demo applications are accessible using the solution found in [src](https://g
 ### WPF demo applications
 
 * [Modal dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.ModalDialog)
+* [Custom modal dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.ModalCustomDialog)
 * [Non-modal dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.NonModalDialog)
+* [Custom non-modal dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.NonModalCustomDialog)
 * [Message box](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.MessageBox)
 * [Open file dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.OpenFileDialog)
 * [Save file dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.SaveFileDialog)
@@ -16,6 +18,7 @@ All demo applications are accessible using the solution found in [src](https://g
 ### UWP demo applications
 
 * [Content dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/Universal/Demo/Demo.ContentDialog)
+* [Custom content dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/Universal/Demo/Demo.CustomContentDialog)
 * [Message dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/Universal/Demo/Demo.MessageDialog)
 * [Single and mutiple file pickers](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/Universal/Demo/Demo.PickFiles)
 * [Save file picker](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/Universal/Demo/Demo.PickSaveFile)
