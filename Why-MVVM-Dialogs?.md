@@ -4,16 +4,19 @@ It is not a complete all-inclusive MVVM framework. It is designed to simplify th
 
 __Supported WPF dialogs__
 * Modal dialogs
+* Custom modal dialogs
 * Non-modal dialogs
+* Custom non-modal dialogs
 * Message boxes
 * Open file dialogs
 * Save file dialogs
 * Folder browser dialogs
 
 __Supported UWP dialogs__
-* Content dialog
-* Message dialog
-* Single file picker
-* Multiple files picker
-* Save file picker
-* Single folder picker
+* Content dialogs
+* Custom content dialogs
+* Message dialogs
+* Single file pickers
+* Multiple files pickers
+* Save file pickers
+* Single folder pickers
