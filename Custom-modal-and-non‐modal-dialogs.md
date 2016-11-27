@@ -20,8 +20,8 @@ public interface IWindow
     object DataContext { get; set; }
 
     /// <summary>
-    /// Gets or sets the dialog result value, which is the value that is returned from the
-    /// <see cref="ShowDialog" /> method.
+    /// Gets or sets the dialog result value, which is the value that is returned from
+    /// the <see cref="ShowDialog" /> method.
     /// </summary>
     /// <value>
     /// The default is false.
