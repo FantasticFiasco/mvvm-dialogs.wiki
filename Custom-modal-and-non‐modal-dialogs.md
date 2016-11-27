@@ -51,7 +51,7 @@ public interface IWindow
 }
 ```
 
-### Showing a modal dialog using explicit dialog type syntax
+### Showing a modal custom dialog using explicit dialog type syntax
 
 The difference between showing a modal dialog inheriting from `Window` or a modal custom dialog inheriting from `IWindow` is that the latter requires you to call `IDialogService.ShowCustomDialog<T>` instead of `IDialogService.ShowDialog<T>`.
 
@@ -62,3 +62,7 @@ The code required for showing a modal custom dialog is exactly the same indiffer
 ### Showing a non-modal custom dialog using explicit dialog type syntax
 
 The difference between showing a non-modal dialog inheriting from `Window` or a non-modal custom dialog inheriting from `IWindow` is that the latter requires you to call `IDialogService.ShowCustom<T>` instead of `IDialogService.Show<T>`.
+
+### Showing a non-modal custom dialog using implicit dialog type syntax
+
+The code required for showing a modal custom dialog is exactly the same indifferent of whether the dialog is inheriting from `Window` or `IWindow`.
