@@ -3,8 +3,8 @@ __Introduction__
 * [[Demo applications]]
 
 __WPF configuration__
-* [[TODO: Custom dialogs]]
-* [[TODO: Custom dialog type locators]]
+* [[Custom dialogs]]
+* [[Custom dialog type locators]]
 
 __WPF dialog types__
 * [[Modal and non‐modal dialogs]]
