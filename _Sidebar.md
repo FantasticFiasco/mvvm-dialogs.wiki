@@ -15,8 +15,8 @@ __WPF dialog types__
 * [[Folder browser dialog]]
 
 __UWP configuration__
-* [[TODO: Custom content dialogs]]
-* [[TODO: Custom content dialog type locators]]
+* [[Custom content dialogs]]
+* [[Custom content dialog type locators]]
 
 __UWP dialog types__
 * [[Content dialog]]
