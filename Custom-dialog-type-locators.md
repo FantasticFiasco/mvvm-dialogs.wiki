@@ -1,6 +1,6 @@
 Most applications using MVVM follow some kind of naming convention for their views and view models, and the convention often also define where in the project structure one can assume to find them.
 
-The default convention of MVVM Dialogs is:
+The default convention for this framework is:
 
 - Regarding the name, a view model is named as its dialog with the addition of the suffix `ViewModel`
 - Regarding the namespace, either the dialog and its view model are located in the same namespace, or the dialog is located in a namespace that ends with `Views` and the view model is located in a namespace that ends with `ViewModels`
@@ -13,13 +13,13 @@ The remainder of this topic will in detail guide you through building a custom d
 MyAwesomeApplication
 ├── ComponentA
 │   ├── MyDialog.xaml
-│   └── MyDialogViewModel.cs
+│   └── MyDialogVM.cs
 ├── App.xaml
 ├── MainWindow.xaml
-└── MainWindowViewModel.cs
+└── MainWindowVM.cs
 ```
 
-The convention states that dialogs and their view models are placed in the same namespace, and view models are suffixed with `ViewModel`. Before starting the implementation, lets see the interface of a dialog type locator.
+The convention states that dialogs and their view models are placed in the same namespace, and view models are suffixed with `VM`. Before starting the implementation, lets see the interface of a dialog type locator.
 
 ```
 /// <summary>
@@ -59,7 +59,7 @@ public class MyCustomDialogTypeLocator : IDialogTypeLocator
         // Get dialog type name by removing the 'ViewModel' suffix
         string dialogTypeName = viewModelTypeName.Substring(
             0,
-            viewModelTypeName.Length - "ViewModel".Length);
+            viewModelTypeName.Length - "VM".Length);
         
         throw new NotImplementedException();
     }
@@ -79,7 +79,7 @@ public class MyCustomDialogTypeLocator : IDialogTypeLocator
         // Get dialog type name by removing the 'ViewModel' suffix
         string dialogTypeName = viewModelTypeName.Substring(
             0,
-            viewModelTypeName.Length - "ViewModel".Length);
+            viewModelTypeName.Length - "VM".Length);
         
         return viewModelType.Assembly.GetType(dialogTypeName);
     }
