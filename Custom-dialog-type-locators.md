@@ -56,7 +56,7 @@ public class MyCustomDialogTypeLocator : IDialogTypeLocator
         Type viewModelType = viewModel.GetType();
         string viewModelTypeName = viewModelType.FullName;
 
-        // Get dialog type name by removing the 'ViewModel' suffix
+        // Get dialog type name by removing the 'VM' suffix
         string dialogTypeName = viewModelTypeName.Substring(
             0,
             viewModelTypeName.Length - "VM".Length);
@@ -76,7 +76,7 @@ public class MyCustomDialogTypeLocator : IDialogTypeLocator
         Type viewModelType = viewModel.GetType();
         string viewModelTypeName = viewModelType.FullName;
 
-        // Get dialog type name by removing the 'ViewModel' suffix
+        // Get dialog type name by removing the 'VM' suffix
         string dialogTypeName = viewModelTypeName.Substring(
             0,
             viewModelTypeName.Length - "VM".Length);
