@@ -3,8 +3,8 @@ __Introduction__
 * [[Demo applications]]
 
 __WPF configuration__
-* [[Custom dialogs]]
 * [[Custom dialog type locators]]
+* [[Custom dialogs]]
 
 __WPF dialog types__
 * [[Modal and non‐modal dialogs]]
@@ -15,8 +15,8 @@ __WPF dialog types__
 * [[Folder browser dialog]]
 
 __UWP configuration__
-* [[Custom content dialogs]]
 * [[Custom content dialog type locators]]
+* [[Custom content dialogs]]
 
 __UWP dialog types__
 * [[Content dialog]]
