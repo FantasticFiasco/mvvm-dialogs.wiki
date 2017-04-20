@@ -4,7 +4,6 @@ __Introduction__
 
 __WPF configuration__
 * [[Custom dialog type locators]]
-* [[Custom dialogs]]
 
 __WPF dialog types__
 * [[Modal and non‐modal dialogs]]
@@ -16,7 +15,6 @@ __WPF dialog types__
 
 __UWP configuration__
 * [[Custom content dialog type locators]]
-* [[Custom content dialogs]]
 
 __UWP dialog types__
 * [[Content dialog]]
