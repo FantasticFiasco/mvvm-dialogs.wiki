@@ -82,8 +82,6 @@ public class MyCustomDialogTypeLocator : IDialogTypeLocator
             viewModelTypeName.Length - "VM".Length);
         
         return viewModelType.Assembly.GetType(dialogTypeName);
-
-        // for UWP: return viewModelType.GetTypeInfo().Assembly.GetType(dialogTypeName);
     }
 }
 ```
