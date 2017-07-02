@@ -21,7 +21,7 @@ MyAwesomeApplication
 
 The convention states that content dialogs and their view models are placed in the same namespace, and view models are suffixed with `VM`. Before starting the implementation, lets see the interface of a dialog type locator.
 
-```
+```csharp
 /// <summary>
 /// Interface responsible for finding a dialog type matching a view model.
 /// </summary>
@@ -36,7 +36,7 @@ public interface IDialogTypeLocator
 
 So for any given view model instance we are supposed to return the type of its corresponding content dialog. Sounds easy enough, lets start with stubs.
 
-```
+```csharp
 public class MyCustomDialogTypeLocator : IDialogTypeLocator
 {
     public Type Locate(INotifyPropertyChanged viewModel)
@@ -48,7 +48,7 @@ public class MyCustomDialogTypeLocator : IDialogTypeLocator
 
 The next step will be to implement some kind of logic that based on the type of the view model can calculate what its corresponding content dialog type ought to be named according to our defined naming convention.
 
-```
+```csharp
 public class MyCustomDialogTypeLocator : IDialogTypeLocator
 {
     public Type Locate(INotifyPropertyChanged viewModel)
@@ -68,7 +68,7 @@ public class MyCustomDialogTypeLocator : IDialogTypeLocator
 
 Ok, at this point we have the content dialog type name, but the interface require the type to be returned, not its name. Lets do that and complete the implementation.
 
-```
+```csharp
 public class MyCustomDialogTypeLocator : IDialogTypeLocator
 {
     public Type Locate(INotifyPropertyChanged viewModel)
@@ -92,7 +92,7 @@ How that is done depends on the application. If you are using an IoC container y
 
 For this application, lets assume that we are creating the dialog service in `MainPageVM`.
 
-```
+```csharp
 public class MainPageVM: INotifyPropertyChanged
 {
     private readonly IDialogService dialogService;
