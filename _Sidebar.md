@@ -1,5 +1,5 @@
 __Introduction__
-* [[Why MVVM Dialogs?]]
+* [[What MVVM Dialogs will do for you]]
 * [[Demo applications]]
 
 __WPF configuration__
