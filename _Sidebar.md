@@ -1,8 +1,10 @@
 __Introduction__
+
 * [[What MVVM Dialogs will do for you]]
 * [[Demo applications]]
 
 __WPF dialog types__
+
 * [[Modal and non‐modal dialogs]]
 * [[Custom modal and non‐modal dialogs]]
 * [[Message box]]
@@ -11,9 +13,11 @@ __WPF dialog types__
 * [[Folder browser dialog]]
 
 __WPF configuration__
+
 * [[Custom dialog type locators]]
 
 __UWP dialog types__
+
 * [[Content dialog]]
 * [[Custom content dialog]]
 * [[Message dialog]]
@@ -22,7 +26,9 @@ __UWP dialog types__
 * [[Single folder picker]]
 
 __UWP configuration__
+
 * [[Custom content dialog type locators]]
 
 __Advanced usage__
+
 * [[Logging]]
