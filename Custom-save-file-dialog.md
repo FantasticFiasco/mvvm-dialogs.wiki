@@ -40,7 +40,7 @@ public class MainWindowViewModel : INotifyPropertyChanged
 }
 ```
 
-We now have the dialog service configured to use the custom framework dialog factory. The following steps are the same for standard open file dialogs.
+We now have the dialog service configured to use the custom framework dialog factory. The following steps are the same for standard save file dialogs.
 
 ```xaml
 <UserControl
