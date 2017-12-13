@@ -8,18 +8,22 @@ All demo applications are accessible using the solution found in [src](https://g
 
 * [Modal dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.ModalDialog)
 * [Non-modal dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.NonModalDialog)
-* [Custom modal dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.ModalCustomDialog)
-* [Custom non-modal dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.NonModalCustomDialog)
 * [Message box](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.MessageBox)
 * [Open file dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.OpenFileDialog)
 * [Save file dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.SaveFileDialog)
 * [Folder browser dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.FolderBrowserDialog)
+* [Custom modal dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.ModalCustomDialog)
+* [Custom non-modal dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.NonModalCustomDialog)
+* [Custom message box](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.CustomMessageBox)
+* [Custom open file dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.CustomOpenFileDialog)
+* [Custom save file dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.CustomSaveFileDialog)
+* [Custom folder browser dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/NET/Demos/Demo.CustomFolderBrowserDialog)
 
 ### UWP demo applications
 
 * [Content dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/Universal/Demo/Demo.ContentDialog)
-* [Custom content dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/Universal/Demo/Demo.CustomContentDialog)
 * [Message dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/Universal/Demo/Demo.MessageDialog)
 * [Single and mutiple file pickers](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/Universal/Demo/Demo.PickFiles)
 * [Save file picker](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/Universal/Demo/Demo.PickSaveFile)
 * [Single folder picker](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/Universal/Demo/Demo.PickSingleFolder)
+* [Custom content dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/src/Universal/Demo/Demo.CustomContentDialog)
