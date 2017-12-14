@@ -1,4 +1,4 @@
-For each supported dialog type there is a demo application showing you its usage with `IDialogService`.
+For each supported dialog type there is a sample application showing you its usage with `IDialogService`.
 
 The demo applications are implemented using [MVVM Light Toolkit](http://www.mvvmlight.net/). The popularity of the framework and the fact that it now is a part of [.NET Foundation](https://www.dotnetfoundation.org/) makes it a good candidate for any project.
 

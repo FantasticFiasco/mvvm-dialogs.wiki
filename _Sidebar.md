@@ -1,7 +1,7 @@
 __Introduction__
 
 * [[What MVVM Dialogs will do for you]]
-* [[Demo applications]]
+* [[Sample applications]]
 
 __WPF dialog types__
 
