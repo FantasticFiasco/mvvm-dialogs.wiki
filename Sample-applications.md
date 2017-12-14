@@ -1,10 +1,10 @@
 For each supported dialog type there is a sample application showing you its usage with `IDialogService`.
 
-The demo applications are implemented using [MVVM Light Toolkit](http://www.mvvmlight.net/). The popularity of the framework and the fact that it now is a part of [.NET Foundation](https://www.dotnetfoundation.org/) makes it a good candidate for any project.
+The sample applications are implemented using [MVVM Light Toolkit](http://www.mvvmlight.net/). The popularity of the framework and the fact that it now is a part of [.NET Foundation](https://www.dotnetfoundation.org/) makes it a good candidate for any project.
 
-All demo applications are accessible using the solution found in [repository](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master), but you can also open the individual projects found in the following paths.
+All sample applications are accessible using the solution found in [repository](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master), but you can also open the individual projects found in the following paths.
 
-### WPF demo applications
+### WPF sample applications
 
 * [Modal dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/net/Demo.ModalDialog)
 * [Non-modal dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/net/Demo.NonModalDialog)
@@ -19,7 +19,7 @@ All demo applications are accessible using the solution found in [repository](ht
 * [Custom save file dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/net/Demo.CustomSaveFileDialog)
 * [Custom folder browser dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/net/Demo.CustomFolderBrowserDialog)
 
-### UWP demo applications
+### UWP sample applications
 
 * [Content dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/universal/Demo.ContentDialog)
 * [Message dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/universal/Demo.MessageDialog)
