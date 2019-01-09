@@ -2,7 +2,7 @@ For each supported dialog type there is a sample application showing you its usa
 
 The sample applications are implemented using [MVVM Light Toolkit](http://www.mvvmlight.net/). The popularity of the framework and the fact that it now is a part of [.NET Foundation](https://www.dotnetfoundation.org/) makes it a good candidate for any project.
 
-All sample applications are accessible using the solution found in [repository](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master), but you can also open the individual projects found in the following paths.
+All sample applications are accessible using the solution found in the [repository](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master), but you can also open the individual projects found in the following paths.
 
 ### WPF sample applications
 
