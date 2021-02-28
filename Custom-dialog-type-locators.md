@@ -93,13 +93,13 @@ How that is done depends on the application. If you are using an IoC container y
 For this application, lets assume that we are creating the dialog service in `MainWindowViewModel`.
 
 ```csharp
-public class MainWindowViewModel : INotifyPropertyChanged
+public class MainWindowVM : INotifyPropertyChanged
 {
     private readonly IDialogService dialogService;
 
     public MainWindowViewModel()
     {
-        dialogService = new DialogService(new MyCustomDialogTypeLocator());
+        dialogService = new DialogService(dialogTypeLocator: new MyCustomDialogTypeLocator());
     }
 
     ...
@@ -107,3 +107,5 @@ public class MainWindowViewModel : INotifyPropertyChanged
 ```
 
 And there we have it, a dialog service with a fully functional implementation of a dialog type locator!
+
+For a complete working sample, please see [Demo.CustomDialogTypeLocator](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/net-core/Demo.CustomDialogTypeLocator).
