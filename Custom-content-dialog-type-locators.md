@@ -1,11 +1,11 @@
 Most applications using MVVM follow some kind of naming convention for their views and view models, and the convention often also define where in the project structure one can assume to find them.
 
-The default convention for this framework is:
+The default convention for this library is:
 
 - Regarding the name, a view model is named as its content dialog with the addition of the suffix `ViewModel`
 - Regarding the namespace, either the content dialog and its view model are located in the same namespace, or the content dialog is located in a namespace that ends with `Views` and the view model is located in a namespace that ends with `ViewModels`
 
-This convention will most definitely not conform to all applications, but indifferently of the convention used in your application you should still be able to use MVVM Dialogs. The way this framework supports all possible conventions is by introducing a concept called _dialog type locators_.
+This convention will most definitely not conform to all applications, but indifferently of the convention used in your application you should still be able to use MVVM Dialogs. The way this library supports all possible conventions is by introducing a concept called _dialog type locators_.
 
 The remainder of this topic will in detail guide you through building a custom dialog type locator that fits the convention used in a hypothetical application called `MyAwesomeApplication`. The application has the following structure.
 

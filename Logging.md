@@ -6,4 +6,4 @@ This sample shows how messages are logged using `Trace.WriteLine`.
 Logger.Writer = message => Trace.WriteLine(message);
 ```
 
-The decision to have no dependencies toward third-party logging frameworks like [log4net](https://logging.apache.org/log4net/) or [NLog](http://nlog-project.org/) was a deliberate one. Consumers of this framework should not be force-fed with other dependencies.
+The decision to have no dependencies toward third-party logging frameworks like [log4net](https://logging.apache.org/log4net/) or [NLog](http://nlog-project.org/) was a deliberate one. Consumers of this library should not be force-fed with other dependencies.

@@ -35,7 +35,6 @@ public class MainWindowViewModel : INotifyPropertyChanged
         var frameworkDialogFactory = new CustomFrameworkDialogFactory();
         dialogService = new DialogService(frameworkDialogFactory: frameworkDialogFactory);
     }
-
     ...
 }
 ```
