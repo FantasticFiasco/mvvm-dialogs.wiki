@@ -108,4 +108,4 @@ public class MainWindowVM : INotifyPropertyChanged
 
 And there we have it, a dialog service with a fully functional implementation of a dialog type locator!
 
-For a complete working sample, please see [Demo.CustomDialogTypeLocator](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/net-core/Demo.CustomDialogTypeLocator).
+For a complete working sample, please see [Demo.CustomDialogTypeLocator](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/Demo.CustomDialogTypeLocator).

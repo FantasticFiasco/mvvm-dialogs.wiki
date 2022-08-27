@@ -4,30 +4,21 @@ The sample applications are implemented using the [Windows Community Toolkit](ht
 
 All sample applications are accessible using the solution found in this repository under [samples](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples), but you can also open the individual projects found in the following paths.
 
-### WPF sample applications using .NET Core and .NET Framework
+### Sample applications using .NET Core and .NET Framework
 
-- [Modal dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/wpf/Demo.ModalDialog)
-- [Custom modal dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/wpf/Demo.ModalCustomDialog)
-- [Non-modal dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/wpf/Demo.NonModalDialog)
-- [Custom non-modal dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/wpf/Demo.NonModalCustomDialog)
-- [Message box](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/wpf/Demo.MessageBox)
-- [Custom message box](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/wpf/Demo.CustomMessageBox)
-- [Open file dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/wpf/Demo.OpenFileDialog)
-- [Custom open file dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/wpf/Demo.CustomOpenFileDialog)
-- [Save file dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/wpf/Demo.SaveFileDialog)
-- [Custom save file dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/wpf/Demo.CustomSaveFileDialog)
-- [Folder browser dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/wpf/Demo.FolderBrowserDialog)
-- [Custom folder browser dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/wpf/Demo.CustomFolderBrowserDialog)
+- [Modal dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/Demo.ModalDialog)
+- [Custom modal dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/Demo.ModalCustomDialog)
+- [Non-modal dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/Demo.NonModalDialog)
+- [Custom non-modal dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/Demo.NonModalCustomDialog)
+- [Message box](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/Demo.MessageBox)
+- [Custom message box](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/Demo.CustomMessageBox)
+- [Open file dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/Demo.OpenFileDialog)
+- [Custom open file dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/Demo.CustomOpenFileDialog)
+- [Save file dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/Demo.SaveFileDialog)
+- [Custom save file dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/Demo.CustomSaveFileDialog)
+- [Folder browser dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/Demo.FolderBrowserDialog)
+- [Custom folder browser dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/Demo.CustomFolderBrowserDialog)
 
-- [Activate non-modal dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/wpf/Demo.ActivateNonModalDialog)
-- [Close non-modal dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/wpf/Demo.CloseNonModalDialog)
-- [Custom dialog type locator](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/wpf/Demo.CustomDialogTypeLocator)
-
-### UWP sample applications
-
-- [Content dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/universal/Demo.ContentDialog)
-- [Message dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/universal/Demo.MessageDialog)
-- [Single and multiple file pickers](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/universal/Demo.PickFiles)
-- [Save file picker](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/universal/Demo.PickSaveFile)
-- [Single folder picker](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/universal/Demo.PickSingleFolder)
-- [Custom content dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/universal/Demo.CustomContentDialog)
+- [Activate non-modal dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/Demo.ActivateNonModalDialog)
+- [Close non-modal dialog](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/Demo.CloseNonModalDialog)
+- [Custom dialog type locator](https://github.com/FantasticFiasco/mvvm-dialogs/tree/master/samples/Demo.CustomDialogTypeLocator)

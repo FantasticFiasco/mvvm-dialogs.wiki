@@ -3,7 +3,7 @@ __Introduction__
 - [[What MVVM Dialogs will do for you]]
 - [[Sample applications]]
 
-__WPF dialog types__
+__Dialog types__
 
 - [[Modal and non‐modal dialogs]]
 - [[Message box]]
@@ -16,22 +16,9 @@ __WPF dialog types__
 - [[Custom save file dialog]]
 - [[Custom folder browser dialog]]
 
-__WPF configuration__
+__Configuration__
 
 - [[Custom dialog type locators]]
-
-__UWP dialog types__
-
-- [[Content dialog]]
-- [[Message dialog]]
-- [[Single and multiple file pickers]]
-- [[Save file picker]]
-- [[Single folder picker]]
-- [[Custom content dialog]]
-
-__UWP configuration__
-
-- [[Custom content dialog type locators]]
 
 __Advanced usage__
 
